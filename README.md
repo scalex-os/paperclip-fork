@@ -1,3 +1,17 @@
+<!-- SCALEX_FORK_STUB -->
+
+> ### ScaleX fork — `scalex-os/paperclip-fork`
+>
+> This is a read-only hedge-fork of [`paperclipai/paperclip`](https://github.com/paperclipai/paperclip) pinned to release tag **`v2026.416.0`** for the ScaleX / Oxycell coordination plane (see [ADR 0002](https://github.com/scalex-os/scalex/blob/main/docs/decisions/0002-coordination-plane.md)).
+>
+> - **Operational context:** [`scalex-os/scalex`](https://github.com/scalex-os/scalex)
+> - **Install notes:** [`docs/decisions/0002-coordination-plane-install-notes.md`](https://github.com/scalex-os/scalex/blob/main/docs/decisions/0002-coordination-plane-install-notes.md) in scalex-os/scalex
+> - **Default branch:** `scalex-main` (this branch) — pinned at tag `v2026.416.0`; `master` tracks upstream for future sync
+>
+> Everything below this line is the upstream Paperclip README unchanged.
+
+<!-- /SCALEX_FORK_STUB -->
+
 <p align="center">
   <img src="doc/assets/header.png" alt="Paperclip — runs your business" width="720" />
 </p>
